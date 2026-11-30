@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 
 export const connectDB = async () => {
-    mongoose.connect("mongodb+srv://dibakarroycoin_db_user:kcI1jKbrM8dXVt9P@cluster0.w08sv4i.mongodb.net/LibraryManagement")
+    mongoose.connect(process.env.MONGODB_URI)
         .then(() => {
             console.log("MongoDB connected successfully");
         })
